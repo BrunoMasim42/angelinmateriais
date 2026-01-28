@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Angelin de Materiais de Construção</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ICONES -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+    <div class="logo">Angelin</div>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Departamentos</a></li>
+
+            <li>
+                <a href="#">Artigos</a>
+                <ul class="dropdown">
+                    <li>Materiais de EPI</li>
+                    <li>Ferramentas</li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Materiais de Estrutura</a>
+                <ul class="dropdown">
+                    <li>Cimento</li>
+                    <li>Areia</li>
+                    <li>Seixo</li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Materiais de Acabamento</a>
+                <ul class="dropdown">
+                    <li>Porcelanato</li>
+                    <li>Cerâmicas</li>
+                    <li>Azulejos</li>
+                    <li>Tintas</li>
+                    <li>Argamassas</li>
+                    <li>Louças Sanitárias</li>
+                    <li>Forros</li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="header-icons">
+        <i class="fab fa-whatsapp"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fas fa-envelope"></i>
+        <i class="fas fa-bars hamburger" id="hamburger"></i>
+    </div>
+</header>
+
+<!-- BUSCA -->
+<section class="search-area">
+    <div class="search-box">
+        <input type="text" placeholder="Buscar produtos">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+
+    <button class="btn">Faça seu cadastro</button>
+    <button class="btn"><i class="fas fa-user"></i> Acesse sua conta</button>
+    <a href=""><i class="fas fa-shopping-cart cart"></i></a>
+</section>
+
+<!-- BANNER -->
+<section class="banner"></section>
+
+<!--Carrossel Imagens-->
+
+<section class="carousel-banner">
+    <div class="carousel-banner-track">
+        <img src="img/carrossel/07.jfif" alt="Banner 1">
+        <img src="img/carrossel/06.jfif" alt="Banner 2">
+        <img src="img/carrossel/05.jpg" alt="Banner 3">
+        <img src="img/carrossel/03.jfif" alt="Banner 4">
+        <img src="img/carrossel/06.jfif" alt="Banner 5">
+
+        <!-- CLONES para loop infinito -->
+        <img src="img/03.jpg" alt="Banner 1 clone">
+        <img src="img/05.png" alt="Banner 2 clone">
+    </div>
+</section>
+
+
+<!-- SEÇÕES COM CARROSSEL -->
+<section class="section">
+    <h2>Produtos em Destaque</h2>
+    <div class="carousel">
+        <button class="arrow left">❮</button>
+        <div class="carousel-track">
+
+            <div class="card">
+                <img src="img/01.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/01.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/03.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/05.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/06.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <img src="img/08.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <img src="img/02.jfif">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <img src="img/07.jfif">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <!-- DUPLIQUE ATÉ 10 -->
+
+        </div>
+        <button class="arrow right">❯</button>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Mais Vendidos</h2>
+    <div class="carousel">
+        <button class="arrow left">❮</button>
+        <div class="carousel-track">
+            <!-- cards -->
+
+            <div class="card">
+                <img src="img/01.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/01.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/03.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/05.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/06.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <img src="img/08.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+        </div>
+        <button class="arrow right">❯</button>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Tudo para sua Casa</h2>
+    <div class="carousel">
+        <button class="arrow left">❮</button>
+        <div class="carousel-track">
+            <!-- cards -->
+
+            <div class="card">
+                <img src="img/01.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/01.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/03.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/05.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/06.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <img src="img/08.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+        </div>
+        <button class="arrow right">❯</button>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Ofertas do Mês</h2>
+    <div class="carousel">
+        <button class="arrow left">❮</button>
+        <div class="carousel-track">
+            <!-- cards -->
+
+            <div class="card">
+                <img src="img/01.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/01.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/03.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/05.png">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/06.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <img src="img/08.jpg">
+                <div class="card-content">
+                    <h3>Produto 1</h3>
+                    <p>Descrição do produto com até 150 caracteres.</p>
+                    <span class="price">R$ 199,90</span>
+                </div>
+            </div>
+
+        </div>
+        <button class="arrow right">❯</button>
+    </div>
+</section>
+
+<footer>
+    © Todos os direitos reservados/Desenvolvido por Unique_STI
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
